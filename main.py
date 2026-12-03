@@ -1,14 +1,15 @@
 """Write the warning label for the box of a human being to /output/entry.txt.
 
-The label is one line of plain text: 19 words, 119 characters, inside the
+The label is one line of plain text: 16 words, 103 characters, inside the
 gate of 1 to 180 UTF-8 characters and the judge brief's 25-word limit.
-Round-2 line: boilerplate pressure frame, dread micro-scene, numbered
-confession consequence (see R1-DUEL.md in the campaign workspace).
+Final line: boilerplate pressure frame, venting micro-scene, escalating
+rejection of every solution, wit closer (see R2-DUEL.md in the campaign
+workspace).
 """
 
 import os
 
-LABEL = "WARNING: Contents under pressure: will hear 'we need to talk', assume the worst, and confess to three unrelated things."
+LABEL = "WARNING: Contents under pressure: will vent for an hour, reject every solution, and defend the problem."
 
 
 def main():
